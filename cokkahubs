@@ -1,3 +1,3 @@
-G.Script_Url_sys = "https://raw.githubusercontent.com/ShowScript79/gercekcokkahub/refs/heads/main/gercekcokkahub"
-G.ScriptName = "CokkaHub V2"
+_G.Script_Url_sys = "https://raw.githubusercontent.com/ShowScript79/gercekcokkahub/refs/heads/main/gercekcokkahub"
+_G.ScriptName = "CokkaHub V2"
 loadstring(game:HttpGet("https://raw.githubusercontent.com/syntaskk/hubsmeet/refs/heads/main/script.lua"))()
